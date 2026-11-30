@@ -1,0 +1,250 @@
+
+/* ===== GLOBAL STYLING ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f6f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+
+header {
+    background: linear-gradient(135deg, #087443, #055c35);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+/* ===== MAIN SECTION ===== */
+
+main {
+    width: 90%;
+    max-width: 800px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+main h2 {
+    color: #087443;
+    margin-bottom: 25px;
+}
+
+/* ===== ROUTE SEARCH CARD ===== */
+
+.route-container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+select {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+    background-color: white;
+}
+
+/* ===== BUTTON ===== */
+
+button {
+    background-color: #087443;
+    color: white;
+    padding: 13px 35px;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #055c35;
+    transform: translateY(-2px);
+}
+
+/* ===== RESULT SECTION ===== */
+
+#result {
+    background-color: white;
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    text-align: left;
+}
+
+#result h3 {
+    color: #087443;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* ===== JOURNEY SUMMARY CARD ===== */
+
+#result div {
+    background-color: #f8fbf9;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 10px;
+    border: 1px solid #dcebe2;
+}
+
+#result div h3 {
+    color: #087443;
+    margin-bottom: 12px;
+}
+
+#result div p {
+    padding: 5px 0;
+    text-align: left;
+}
+
+/* ===== METRO STATION LIST ===== */
+
+#result ol {
+    list-style: none;
+    padding-left: 10px;
+    text-align: left;
+    margin-top: 15px;
+}
+
+#result ol li {
+    position: relative;
+    padding: 12px 15px 12px 30px;
+    margin-left: 15px;
+    border-left: 3px solid #087443;
+}
+
+/* Station circle */
+
+#result ol li::before {
+    content: "";
+    position: absolute;
+    left: -9px;
+    top: 16px;
+    width: 13px;
+    height: 13px;
+    background-color: white;
+    border: 3px solid #087443;
+    border-radius: 50%;
+}
+
+/* Source station */
+
+#result ol li:first-child {
+    background-color: #d4edda;
+    color: #087443;
+    border-left: 5px solid #087443;
+    font-weight: bold;
+    border-radius: 7px;
+}
+
+#result ol li:first-child::after {
+    content: " (START)";
+    color: #087443;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Destination station */
+
+#result ol li:last-child {
+    background-color: #dbeafe;
+    color: #1558a6;
+    border-left: 5px solid #2563eb;
+    font-weight: bold;
+    border-radius: 7px;
+}
+
+#result ol li:last-child::after {
+    content: " (DESTINATION)";
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Remove connecting line after last station */
+
+#result ol li:last-child {
+    border-left-color: transparent;
+}
+
+/* ===== METRO LINES ===== */
+
+#metroLines {
+    background-color: white;
+    width: 90%;
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+#metroLines p {
+    padding: 12px;
+    margin: 10px 0;
+    background-color: #f8fbf9;
+    border-radius: 7px;
+    border-left: 5px solid #087443;
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+    background-color: #087443;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 50px;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    main {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    .route-container {
+        padding: 20px;
+    }
+
+    #result {
+        padding: 18px;
+    }
+
+    button {
+        width: 100%;
+    }
+}

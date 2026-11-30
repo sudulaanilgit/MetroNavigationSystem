@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Hyderabad Metro Navigation System</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Hyderabad Metro Navigation System</h1>
+        <p>Welcome to Hyderabad Metro</p>
+    </header>
+
+    <main>
+
+        <h2>Find Your Metro Route</h2>
+
+        <div class="route-container">
+
+            <label for="source">Source Station:</label>
+            <select id="source">
+                <option value="">Select Source Station</option>
+            </select>
+
+            <br><br>
+
+            <label for="destination">Destination Station:</label>
+            <select id="destination">
+                <option value="">Select Destination Station</option>
+            </select>
+
+            <br><br>
+
+            <button id="searchBtn">Find Route</button>
+
+        </div>
+
+        <div id="result">
+            <h3>Metro Route Details</h3>
+            <p>Your route will appear here.</p>
+        </div>
+        <hr>
+
+       <h2>Hyderabad Metro Lines</h2>
+
+       <div id="metroLines">
+           Loading Metro Lines...
+       </div>
+
+    </main>
+
+    <footer>
+        <p>Hyderabad Metro Navigation System</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
